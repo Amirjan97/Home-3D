@@ -1,0 +1,6 @@
+{
+  "name": "Мой Дом 3D",
+  "description": "Интерактивная 3D-прогулка по частному дому и двору с загрузкой 3D-сканов, честными коллизиями, тремя режимами камер и переключением стилизации.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
